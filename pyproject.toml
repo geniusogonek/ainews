@@ -1,0 +1,10 @@
+[project]
+name = "ainews"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "openai>=3.65.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
