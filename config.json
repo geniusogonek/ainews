@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "username": "meduzalive",
+      "name": "Медуза",
+      "enabled": true,
+      "priority": 0.8,
+      "category": "news"
+    },
+    {
+      "username": "maximkatz",
+      "name": "Максим Кац",
+      "enabled": true,
+      "priority": 1.0,
+      "category": "opinion"
+    }
+  ],
+  "filters": {
+    "ignore_advertising": true,
+    "ignore_reposts": true,
+    "ignore_low_quality": true
+  },
+  "publishing": {
+    "include_source": true,
+    "include_original_link": true,
+    "reply_to_original_event": true
+  }
+}

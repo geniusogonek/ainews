@@ -1,2 +1,58 @@
+# Secrets
 .env
-.venv
+.env.*
+!.env.example
+*.secret
+secrets/
+
+# Telegram sessions and credentials
+*.session
+*.session-journal
+*.session-wal
+*.session-shm
+*.session-journal
+tdata/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Databases and runtime data
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+tmp/
+temp/
+.cache/
