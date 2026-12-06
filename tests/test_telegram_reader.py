@@ -160,6 +160,9 @@ async def test_empty_message_advances_cursor_without_saving(monkeypatch):
 @pytest.mark.asyncio
 async def test_first_run_skips_messages_older_than_lookback(monkeypatch):
     from datetime import timedelta
+    from ainews.settings import settings
+
+    monkeypatch.setattr(settings, "initial_lookback_hours", 1)
 
     db = FakeDatabase(last_id=0)
 

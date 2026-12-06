@@ -28,7 +28,7 @@ class NewsPipeline:
         update: bool = False,
     ) -> str:
         if update:
-            lead = "Появилось обновление:"
+            lead = "Важное обновление:"
         else:
             lead = ""
 
